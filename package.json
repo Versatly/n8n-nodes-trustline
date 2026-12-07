@@ -1,0 +1,62 @@
+{
+  "name": "n8n-nodes-trustline",
+  "version": "0.1.0",
+  "description": "n8n nodes for Trustline e-signatures: send documents for signature, get status, and trigger on completed, signed, declined or voided documents.",
+  "license": "MIT",
+  "homepage": "https://github.com/Versatly/n8n-nodes-trustline",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "trustline",
+    "e-signature",
+    "esignature",
+    "signature",
+    "pdf"
+  ],
+  "author": {
+    "name": "Versatly Holdings, LLC",
+    "email": "pedro@trustline.app"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Versatly/n8n-nodes-trustline.git"
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "build:watch": "tsc --watch",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "release": "n8n-node release",
+    "prepublishOnly": "n8n-node prerelease",
+    "typecheck": "tsc --noEmit -p tsconfig.test.json",
+    "test": "vitest --run test/unit.test.mts",
+    "test:live": "vitest --run test/live.test.mts",
+    "check": "npm run -s typecheck && npm run -s lint && npm test && npm run -s build"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/TrustlineApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Trustline/Trustline.node.js",
+      "dist/nodes/Trustline/TrustlineTrigger.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "*",
+    "eslint": "9.32.0",
+    "prettier": "3.6.2",
+    "release-it": "^21.1.0",
+    "typescript": "5.9.2",
+    "vitest": "^3.2.7"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}

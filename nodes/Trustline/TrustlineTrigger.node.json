@@ -1,0 +1,10 @@
+{
+	"node": "n8n-nodes-trustline.trustlineTrigger",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Productivity"],
+	"resources": {
+		"credentialDocumentation": [{ "url": "https://github.com/Versatly/n8n-nodes-trustline#credentials" }],
+		"primaryDocumentation": [{ "url": "https://trustline.app/docs/api" }]
+	}
+}

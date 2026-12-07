@@ -1,0 +1,104 @@
+{
+  "account": {
+    "plan": "team",
+    "status": "trialing",
+    "trialEnd": "2026-12-21T20:48:03.632Z",
+    "canSend": true,
+    "used": 0,
+    "api": 0,
+    "redirect": true
+  },
+  "unauthorized": {
+    "error": "unauthorized",
+    "msg": "missing or invalid API key",
+    "hint": "send Authorization: Bearer <tlk_ API key or OAuth token>; https://trustline.app/docs/agents#connect"
+  },
+  "create": {
+    "id": "env_jghpayz217jpf9xg",
+    "status": "sent",
+    "signers": [
+      {
+        "id": "sgn_rgwak2zhsa80930d",
+        "email": "ada@integrations.example",
+        "order": 1,
+        "status": "notified",
+        "turn": true
+      }
+    ]
+  },
+  "status_sent": {
+    "id": "env_jghpayz217jpf9xg",
+    "status": "sent",
+    "signers": [
+      {
+        "id": "sgn_rgwak2zhsa80930d",
+        "email": "ada@integrations.example",
+        "order": 1,
+        "status": "notified",
+        "turn": true
+      }
+    ]
+  },
+  "status_completed": {
+    "id": "env_jghpayz217jpf9xg",
+    "status": "completed",
+    "signers": [
+      {
+        "id": "sgn_rgwak2zhsa80930d",
+        "email": "ada@integrations.example",
+        "order": 1,
+        "status": "signed"
+      }
+    ],
+    "signedSha256": "8eb1b378159cfd7ad4e7ef2d1cb245e3ae3d4cb8c7cc52948405202a3590943f"
+  },
+  "not_found": {
+    "error": "not_found",
+    "msg": "document not found"
+  },
+  "bad_request": {
+    "error": "bad_request",
+    "msg": "signers: Invalid input: expected array, received undefined"
+  },
+  "list": [
+    {
+      "id": "env_jghpayz217jpf9xg",
+      "status": "sent",
+      "title": "Integration test agreement"
+    }
+  ],
+  "list_completed": [
+    {
+      "id": "env_jghpayz217jpf9xg",
+      "status": "completed",
+      "title": "Integration test agreement"
+    }
+  ],
+  "hooks": [
+    {
+      "id": "whk_czaekmw4x06r3856",
+      "url": "https://hooks.example.com/trustline",
+      "events": [
+        "envelope.completed"
+      ]
+    }
+  ],
+  "hook_add": {
+    "id": "whk_czaekmw4x06r3856",
+    "secret": "whsec_fixture_not_a_real_secret"
+  },
+  "delivery_completed": {
+    "headers": {
+      "content-type": "application/json",
+      "user-agent": "Trustline-Webhooks/1",
+      "trustline-signature": "t=1796676801,v1=76e52c86762e7cb87352ca3014a87b22c224d367b6be4f35736ca9cecb1724f6",
+      "trustline-event-id": "env_jghpayz217jpf9xg.7",
+      "idempotency-key": "env_jghpayz217jpf9xg.7"
+    },
+    "body": "{\"created\":\"2026-12-07T20:53:18.693Z\",\"data\":{\"signedSha256\":\"8eb1b378159cfd7ad4e7ef2d1cb245e3ae3d4cb8c7cc52948405202a3590943f\"},\"envelope\":{\"id\":\"env_jghpayz217jpf9xg\",\"status\":\"completed\"},\"id\":\"env_jghpayz217jpf9xg.7\",\"type\":\"envelope.completed\"}"
+  },
+  "download_completed": {
+    "pdf": "https://trustline.app/api/dl/env_jghpayz217jpf9xg/signed?t=redacted",
+    "cert": "https://trustline.app/api/dl/env_jghpayz217jpf9xg/certificate?t=redacted"
+  }
+}
